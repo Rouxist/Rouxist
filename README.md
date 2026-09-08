@@ -1,15 +1,14 @@
 ### Info
 
-[[website]](https://www.rouxist.com/) [[cv]](https://www.rouxist.com/assets/cv/cv_20260321.pdf) [[linkedin]](https://www.linkedin.com/in/yongjin-kang/)
+[[website]](https://www.rouxist.com/) [[cv]](https://www.rouxist.com/assets/cv/cv_20260809.pdf) [[linkedin]](https://www.linkedin.com/in/yongjin-kang/)
 
 ### Interests
 
-Empirical Asset Pricing | Cryptocurrencies | Stablecoins  
-Causal ML | Quantile Regression
+Empirical Asset Pricing | AI Applications in Finance | Information Processing
 
 ### 실감
 
-Co-Founder로 일하고 있는 에듀테크 앱 서비스입니다. [[웹사이트]](https://silgam.app/) [[블로그]](https://blog.silgam.app/) [[다운로드]](https://silgam.app/download)
+_Freelance_. [[웹사이트]](https://silgam.app/) [[블로그]](https://blog.silgam.app/) [[다운로드]](https://silgam.app/download)
 
 ### Rubik's Cube
 
