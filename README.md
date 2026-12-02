@@ -1,6 +1,6 @@
 ### Info
 
-[[website]](https://www.rouxist.com/) [[cv]](https://www.rouxist.com/assets/cv/cv_20260809.pdf) [[linkedin]](https://www.linkedin.com/in/yongjin-kang/)
+[[website]](https://www.rouxist.com/) [[cv]](https://www.rouxist.com/assets/cv/cv_20260915.pdf) [[linkedin]](https://www.linkedin.com/in/yongjin-kang/)
 
 ### Interests
 
